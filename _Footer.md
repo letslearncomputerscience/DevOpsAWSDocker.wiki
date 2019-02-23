@@ -1,1 +1,1 @@
-Sirani McNeill
+Content by Workshops, Hackathons and Learn in Computer Science Meetup
